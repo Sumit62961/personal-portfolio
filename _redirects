@@ -1,0 +1,4 @@
+# Hide development source entry points while keeping the built, hashed
+# assets behind them. Netlify serves 404.html with a real 404 status.
+/style.css*  /404.html  404
+/script.js*  /404.html  404

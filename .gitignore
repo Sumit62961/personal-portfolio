@@ -1,0 +1,18 @@
+# Generated deployment files
+/dist/
+
+# Personal/editor files
+.vscode/
+.idea/
+
+# Résumé and other Word documents
+*.docx
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
