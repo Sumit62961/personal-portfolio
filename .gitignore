@@ -8,6 +8,9 @@
 # Résumé and other Word documents
 *.docx
 
+# Personal photo
+/images/myphoto.jpeg
+
 # Python cache and virtual environments
 __pycache__/
 *.py[cod]
